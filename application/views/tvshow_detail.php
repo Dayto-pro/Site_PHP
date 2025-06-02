@@ -33,7 +33,7 @@
     	<h3>Saison <?= $sNumber ?></h3>
     	<ul>
     	<?php foreach ($eps as $e): ?>
-        	<li>Épisode <?= $e->episode_number ?> – <?= $e->episode_name ?></li>
+        	<li>Épisode <?= $e->episode_number ?>  <?= $e->episode_name ?></li>
     	<?php endforeach; ?>
     	</ul>
 	<?php endforeach; ?>
