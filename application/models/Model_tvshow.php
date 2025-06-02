@@ -21,7 +21,7 @@ class Model_tvshow extends CI_Model
         return $this->db->query($sql)->result();
     }
 
-    /** Récupère une série par son ID */
+    /* Récupère une série par son ID */
     public function getTvshowById($id)
     {
         return $this->db
@@ -31,7 +31,7 @@ class Model_tvshow extends CI_Model
             ->row();
     }
 
-    /** Récupère tous les épisodes d’une série, triés par saison puis épisode */
+    /* Récupère tous les épisodes d’une série, triés par saison puis épisode */
     public function getEpisodesByTvshowId($tvShowId)
     {
         return $this->db
@@ -45,7 +45,7 @@ class Model_tvshow extends CI_Model
             ->result();
     }
 
-    /** Récupère toutes les séries d’un genre donné */
+    /* Récupère toutes les séries d’un genre donné */
     public function getTvshowsByGenre($genre)
     {
         $sql = "
@@ -60,7 +60,7 @@ class Model_tvshow extends CI_Model
         return $this->db->query($sql, [$genre])->result();
     }
 
-    /** Récupère tous les genres disponibles */
+    /* Récupère tous les genres disponibles */
     public function getAllGenres()
     {
         return $this->db
@@ -71,7 +71,7 @@ class Model_tvshow extends CI_Model
             ->result();
     }
 
-    /** Recherche une série par nom et (optionnellement) par genre */
+    /* Recherche une série par nom et (optionnellement) par genre */
     public function searchTvshows($query, $genre = null)
     {
         $sql = "
