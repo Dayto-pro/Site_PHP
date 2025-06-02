@@ -20,4 +20,13 @@ class Model_user extends CI_Model {
         }
         return false;
     }
+    public function userExists($login) {
+    $query = $this->db->get_where('users', ['login' => $login]);
+    return $query->num_rows() > 0;
+}
+
+    public function registerUser($login, $password) {
+        $this->db->insert('users', ['login' => $login, 'password' => $password]);
+    }
+
 }
